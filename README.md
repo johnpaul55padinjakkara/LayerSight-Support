@@ -8,7 +8,7 @@ Thank you for using Layer Sight! If you are encountering an issue, want to reque
 
 ### 1. Open a Support Ticket (Recommended)
 
-If you have a GitHub account, please look through our active tickets or open a new one on our [Public Issue Tracker](ISSUE_TRACKER_URL).
+If you have a GitHub account, please look through our active tickets or open a new one on our [Public Issue Tracker](https://github.com/johnpaul55padinjakkara/LayerSight-Support/issues).
 
 * *Best for: Bug reports, unexpected crashes, models that don't open or look wrong, and specific feature requests.*
 
